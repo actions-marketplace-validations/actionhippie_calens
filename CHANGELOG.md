@@ -1,5 +1,83 @@
 # Changelog
 
+## [1.14.2](https://github.com/actionhippie/calens/compare/v1.14.1...v1.14.2) (2026-07-13)
+
+## [1.14.1](https://github.com/actionhippie/calens/compare/v1.14.0...v1.14.1) (2026-06-22)
+
+### Dependencies
+
+* **patch:** update docker digests ([#93](https://github.com/actionhippie/calens/issues/93)) ([69e98b5](https://github.com/actionhippie/calens/commit/69e98b5d192ec7a8341d064897ca12dfdf65d01c))
+* **patch:** update docker digests ([#94](https://github.com/actionhippie/calens/issues/94)) ([8fe75a3](https://github.com/actionhippie/calens/commit/8fe75a300fe7c2fc7f275064976af80613e35d89))
+* **patch:** update docker digests ([#95](https://github.com/actionhippie/calens/issues/95)) ([da83024](https://github.com/actionhippie/calens/commit/da830243be612c30a98d8a5cb9fdfd635c064a03))
+* **patch:** update docker digests ([#96](https://github.com/actionhippie/calens/issues/96)) ([3f9c9bc](https://github.com/actionhippie/calens/commit/3f9c9bc59e2158c1ad5dcd7cd8d3b915d3635d5d))
+
+### Miscellaneous
+
+* **flake:** updated lockfile [skip ci] ([8889621](https://github.com/actionhippie/calens/commit/8889621ab345adf66b2080f929700803b5add0c5))
+
+## [1.14.0](https://github.com/actionhippie/calens/compare/v1.13.5...v1.14.0) (2026-06-15)
+
+### Dependencies
+
+* **minor:** update alpine docker tag to v3.24 ([#89](https://github.com/actionhippie/calens/issues/89)) ([d206715](https://github.com/actionhippie/calens/commit/d206715ed5b83c028166a266e57e07fc637a2182))
+* **patch:** update docker digests ([462dde5](https://github.com/actionhippie/calens/commit/462dde5e1126bde4905fa59f57e95dfbb4d74514))
+* **patch:** update docker digests ([19e3336](https://github.com/actionhippie/calens/commit/19e33362290b8c64ea672bbf95838396e05b58b0))
+* **patch:** update docker digests ([#92](https://github.com/actionhippie/calens/issues/92)) ([22b21b2](https://github.com/actionhippie/calens/commit/22b21b24a0d00b554fd15ce6b6a61eb95ab19499))
+
+### Miscellaneous
+
+* **flake:** updated lockfile [skip ci] ([f2f222c](https://github.com/actionhippie/calens/commit/f2f222c6af031b40441cf5dbfae7e2cba4c339fb))
+
+## [1.13.5](https://github.com/actionhippie/calens/compare/v1.13.4...v1.13.5) (2026-06-08)
+
+### Dependencies
+
+* **patch:** update docker digests ([40077f1](https://github.com/actionhippie/calens/commit/40077f10d4ca9e56c4f8af56bac8871f463a4be8))
+
+### Miscellaneous
+
+* **flake:** updated lockfile [skip ci] ([4c49113](https://github.com/actionhippie/calens/commit/4c49113997fa35ec08ee49517e4ae71328a0cd3c))
+* **flake:** updated lockfile [skip ci] ([2b682d1](https://github.com/actionhippie/calens/commit/2b682d10eb689786552d6bc9e25633256adeccad))
+* **flake:** updated lockfile [skip ci] ([76b438f](https://github.com/actionhippie/calens/commit/76b438feeb87b077bb76db7e657fd8719764935f))
+* **flake:** updated lockfile [skip ci] ([1be88b8](https://github.com/actionhippie/calens/commit/1be88b821f4fa2cc2e0a63b29838a0c91c368350))
+
+## [1.13.4](https://github.com/actionhippie/calens/compare/v1.13.3...v1.13.4) (2026-05-11)
+
+### Dependencies
+
+* **patch:** update golang:1.26-alpine docker digest to 91eda97 ([#87](https://github.com/actionhippie/calens/issues/87)) ([4d39cd7](https://github.com/actionhippie/calens/commit/4d39cd72e586abcf4ee2759ac76bbcba2059d3c6))
+
+### Miscellaneous
+
+* **flake:** updated lockfile [skip ci] ([980b19c](https://github.com/actionhippie/calens/commit/980b19c94cd39768e04dbfaba37d85db5c1b4b85))
+* **flake:** updated lockfile [skip ci] ([3b744c4](https://github.com/actionhippie/calens/commit/3b744c472729ca11dd3bd3362b0dc88f5864a974))
+* **flake:** updated lockfile [skip ci] ([85183a9](https://github.com/actionhippie/calens/commit/85183a98a941d15baa5e72effcb73aa118710164))
+
+## [1.13.3](https://github.com/actionhippie/calens/compare/v1.13.2...v1.13.3) (2026-04-20)
+
+### Dependencies
+
+* **patch:** update docker digests ([#85](https://github.com/actionhippie/calens/issues/85)) ([014dc4c](https://github.com/actionhippie/calens/commit/014dc4cfc3ab3da1b64f4807d9bffda60a9e2dda))
+* **patch:** update golang:1.26-alpine docker digest to f853308 ([#86](https://github.com/actionhippie/calens/issues/86)) ([d9fa9db](https://github.com/actionhippie/calens/commit/d9fa9db466f290363659b6fd642da601f7d618e8))
+
+### Miscellaneous
+
+* **flake:** updated lockfile [skip ci] ([6259982](https://github.com/actionhippie/calens/commit/6259982586e0a6ce94110dd130665ad6f2eee47f))
+
+## [1.13.2](https://github.com/actionhippie/calens/compare/v1.13.1...v1.13.2) (2026-04-13)
+
+### Dependencies
+
+* **patch:** update golang:1.26-alpine docker digest to c2a1f7b ([#83](https://github.com/actionhippie/calens/issues/83)) ([afb3925](https://github.com/actionhippie/calens/commit/afb3925968efbc8a305fdefe94b0ee036efa792a))
+
+### Miscellaneous
+
+* **flake:** updated lockfile [skip ci] ([81bd653](https://github.com/actionhippie/calens/commit/81bd65333d2c75a0d07aa150279c8ba6c6637cbe))
+* **flake:** updated lockfile [skip ci] ([3765c33](https://github.com/actionhippie/calens/commit/3765c334c20fd8bf47a85739c625a76a6d9b5a06))
+* **flake:** updated lockfile [skip ci] ([6d2f45a](https://github.com/actionhippie/calens/commit/6d2f45afcdcddcf7c141510bb35b6f06e0e0d531))
+* **flake:** updated lockfile [skip ci] ([b049f59](https://github.com/actionhippie/calens/commit/b049f5969431aa75090a16b5265c82f7106ba367))
+* **flake:** updated lockfile [skip ci] ([e7c210b](https://github.com/actionhippie/calens/commit/e7c210bbadf61b7a36493c0a423309611bda8242))
+
 ## [1.13.1](https://github.com/actionhippie/calens/compare/v1.13.0...v1.13.1) (2026-03-09)
 
 ### Dependencies
